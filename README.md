@@ -33,3 +33,14 @@ The dashboard helps HR teams understand workforce patterns, employee demographic
 
 ## Author
 HR Analytics Dashboard Project
+
+
+## Dashboard Preview
+
+![HR Analytics Dashboard](HR%20Analytics%20Dashboard.png1.png)
+
+
+
+
+
+
